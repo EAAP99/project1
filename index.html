@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería de Arte - Exposición Principal</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="css/respuesta.css">
+</head>
+<body>
+
+    <header>
+        <nav class="menu-navegacion">
+            <a href="#" class="enlace-menu">Inicio</a>
+            <a href="#galeria" class="enlace-menu">Galería</a>
+            <a href="#quienes-somos" class="enlace-menu">Un poco más</a>
+            <a href="#contacto" class="enlace-menu">Contactos</a>
+        </nav>
+    </header>
+
+    <main class="contenedor-principal">
+        <h1 class="titulo-galeria">Exposición Contemporánea</h1>
+        <p class="subtitulo">Explorando el realismo y la irreverencia.</p>
+
+        <section id="obra-principal">
+            <div class="marco-cuadro">
+                <img src="img/principal.jpg" alt="Retrato de Gabriel García Márquez" class="imagen-cuadro">
+            </div>
+            <div class="info-cuadro">
+                <h2>"La irreverencia del genio"</h2>
+                <p class="autor">Homenaje a Gabriel García Márquez</p>
+                <p class="descripcion">
+                    Una pieza impactante que combina el retrato al óleo con texturas mixtas, capturando un gesto audaz, humano y alejado de la solemnidad tradicional del Nobel colombiano.
+                </p>
+            </div>
+        </section>
+
+        <section class="segunda-obra">
+            <div class="marco-cuadro">
+                <img src="img/coronel.jpg" alt="Ilustración de El Coronel no tiene quien le escriba" class="imagen-cuadro">
+            </div>
+            <div class="info-cuadro">
+                <h2>"La espera del coronel"</h2>
+                <p class="autor">Inspirado en El Coronel no tiene quien le escriba</p>
+                <p class="descripcion">
+                    Segunda pieza de la muestra, pensada como acompañamiento del cuadro principal para mostrar cómo una misma clase puede repetirse en distintas obras.
+                </p>
+            </div>
+        </section>
+
+        <section id="galeria" class="galeria-gabo">
+            <h2 class="titulo-galeria-secundaria">Obras destacadas de Gabriel García Márquez</h2>
+            <div class="contenedor-cards">
+                <div class="card-obra">
+                    <div class="marco-cuadro">
+                        <img src="img/soledad.jpg" alt="Cien años de soledad" class="imagen-cuadro">
+                    </div>
+                    <div class="info-cuadro">
+                        <h3>"Cien años de soledad"</h3>
+                        <p class="autor">1967</p>
+                        <p class="descripcion">
+                            La novela más emblemática del realismo mágico. Narra la historia de la familia Buendía a lo largo de generaciones en el mítico Macondo.
+                        </p>
+                    </div>
+                </div>
+                <div class="card-obra">
+                    <div class="marco-cuadro">
+                        <img src="img/images.jpg" alt="El amor en los tiempos del cólera" class="imagen-cuadro">
+                    </div>
+                    <div class="info-cuadro">
+                        <h3>"El amor en los tiempos del cólera"</h3>
+                        <p class="autor">1985</p>
+                        <p class="descripcion">
+                            Una historia de amor perseverante, ambientada en el Caribe colombiano, que explora la espera, el paso del tiempo y la pasión.
+                        </p>
+                    </div>
+                </div>
+                <div class="card-obra">
+                    <div class="marco-cuadro">
+                        <img src="img/cronica.jpg" alt="Crónica de una muerte anunciada" class="imagen-cuadro">
+                    </div>
+                    <div class="info-cuadro">
+                        <h3>"Crónica de una muerte anunciada"</h3>
+                        <p class="autor">1981</p>
+                        <p class="descripcion">
+                            Crónica periodística y novela a la vez, retrata la reconstrucción de un crimen anunciado por todo un pueblo.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="quienes-somos" class="seccion-video">
+            <h2 style="text-align: center;">Un poco más sobre Gabo</h2>
+            <div class="video-contenedor">
+                <video controls poster="img/principal.jpg">
+                    <source src="video/GABRIEL GARCÍA MÁRQUEZ _ Draw My Life.mp4" type="video/mp4">
+                    Tu navegador no soporta la reproducción de video.
+                </video>
+            </div>
+
+            <div class="botones-acciones">
+                <a href="https://www.fundaciongabo.org/es" target="_blank" style="text-decoration: none;">
+                    <button type="button" class="btn-accion btn-enviar">Enviar</button>
+                </a>
+                <button type="button" class="btn-accion btn-guardar" onclick="mostrarModal()">Guardar</button>
+                <button type="button" class="btn-accion btn-otro" onclick="mostrarModalExtra()">Otro botón</button>
+            </div>
+
+            <div id="modal-confirmacion" class="modal-pantalla" onclick="cerrarModal(event)">
+                <div class="modal-contenido" onclick="event.stopPropagation()">
+                    <p>Su imagen ha sido guardada</p>
+                    <button type="button" class="btn-cerrar-modal" onclick="cerrarModal(event)">Cerrar</button>
+                </div>
+            </div>
+
+            <div id="modal-extra" class="modal-pantalla" onclick="cerrarModalExtra(event)">
+                <div class="modal-contenido" onclick="event.stopPropagation()">
+                    <p>Gracias por explorar la galería. Vuelve pronto por más obras de Gabo.</p>
+                    <button type="button" class="btn-cerrar-modal" onclick="cerrarModalExtra(event)">Cerrar</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="seccion-carrusel">
+            <h2 class="titulo-galeria-secundaria">Galería en movimiento</h2>
+            <div class="carrusel-contenedor">
+                <div class="carrusel-slides" id="carrusel-slides">
+                    <div class="slide"><img src="img/principal.jpg" alt="Obra 1 de Gabo"></div>
+                    <div class="slide"><img src="img/coronel.jpg" alt="Obra 2 de Gabo"></div>
+                    <div class="slide"><img src="img/images.jpg" alt="Obra 3 de Gabo"></div>
+                    <div class="slide"><img src="img/cronica.jpg" alt="Obra 4 de Gabo"></div>
+                    <div class="slide"><img src="img/soledad.jpg" alt="Obra 5 de Gabo"></div>
+                </div>
+                <button class="carrusel-btn prev" onclick="moverCarrusel(-1)">&#10094;</button>
+                <button class="carrusel-btn next" onclick="moverCarrusel(1)">&#10095;</button>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contacto">
+        <div class="footer-contenedor">
+            <div class="footer-seccion">
+                <h3>Políticas de publicación</h3>
+                <p>
+                    <a href="#" class="enlace-politica">Términos de uso</a><br>
+                    <a href="#" class="enlace-politica">Política de privacidad</a><br>
+                    <a href="#" class="enlace-politica">Uso de imágenes</a>
+                </p>
+            </div>
+            <div class="footer-seccion">
+                <h3>Síguenos</h3>
+                <p class="redes-enlaces">
+                    <a href="#">Instagram</a>
+                    <a href="#">Facebook</a>
+                    <a href="#">X</a>
+                </p>
+            </div>
+            <div class="footer-seccion">
+                <h3>Sobre esta web</h3>
+                <p>
+                    Sitio creado como práctica de HTML y CSS, con obras inspiradas en Gabriel García Márquez.
+                </p>
+            </div>
+        </div>
+        <p class="texto-footer">&copy; 2026 Galería de Arte Digital - Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
